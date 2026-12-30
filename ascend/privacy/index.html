@@ -12,48 +12,86 @@
 <link rel="icon" href="/ascend/icon.png">
 <link rel="apple-touch-icon" href="/ascend/icon.png">
 <link rel="stylesheet" href="/assets/style.css">
-<style>:root{--navy:#1c2328;--gold:#3de0c5;--link:light-dark(#0f766b,#3de0c5)}.hero p{color:#d5dce0}</style>
+<style>
+:root{--bg:light-dark(#fff,#12171b);--ink:light-dark(#1c2328,#e9eeef);--muted:light-dark(#4f5b61,#aab6ba);--line:light-dark(#d5dddd,#333e45);--card:light-dark(#eef4f3,#1a2126);--navy:#1c2328;--gold:#3de0c5;--link:light-dark(#0f766b,#3de0c5);--tint:light-dark(#d9f5ef,#17443e);--panel:light-dark(#fff,#20292f)}
+.top{background:radial-gradient(900px 420px at 88% 0,#0f766b 0,transparent 70%),linear-gradient(160deg,#2a3238,#151a1e)}
+.hero p{color:#d5dce0}
+.brand{gap:10px}.brand img{width:32px;border-radius:8px}
+.pill{display:inline-block;background:#3de0c5;color:#12211f;font-weight:800;font-size:14px;border-radius:99px;padding:5px 14px;margin-top:24px}
+.ic{width:44px;height:44px;border-radius:12px;background:var(--tint);color:var(--link);display:grid;place-items:center;flex:none}
+.ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.points .ic{margin-bottom:14px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}
+.fact h3{margin:14px 0 6px}.fact p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.5}
+.intro{margin:26px 0 0;color:var(--muted)}
+.policy{display:grid;grid-template-columns:230px minmax(0,1fr);gap:40px;align-items:start}
+.toc{position:sticky;top:20px}.toc strong{display:block;margin-bottom:6px}
+.toc a{display:block;padding:7px 0 7px 14px;border-left:3px solid var(--line);text-decoration:none;font-weight:600;font-size:15px;color:var(--muted)}
+.toc a:hover{color:var(--link);border-color:var(--link)}
+.sec{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px 26px;margin-bottom:16px;scroll-margin-top:16px}
+.sec .head{display:flex;gap:14px;align-items:center;margin-bottom:12px}.sec h2{font-size:22px;margin:0}
+.sec p{margin:0 0 12px}.sec>:last-child{margin-bottom:0}.sec ul{margin:0 0 12px;padding-left:20px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 12px}
+.two div{background:var(--card);border-radius:12px;padding:14px 16px}.two ul{margin:6px 0 0}
+.contact{background:linear-gradient(135deg,#0f766b,#1c2328)}
+.sec.contact{border:0;margin:0}.contact a{color:#7df0dc}
+@media(max-width:900px){.facts{grid-template-columns:1fr 1fr}.policy{grid-template-columns:minmax(0,1fr);gap:24px}.toc{position:static}.toc nav{display:flex;flex-wrap:wrap;gap:8px}.toc a{border:1px solid var(--line);border-radius:99px;padding:9px 14px;background:var(--panel)}}
+@media(max-width:560px){.facts,.two{grid-template-columns:minmax(0,1fr)}.fact{display:grid;grid-template-columns:44px minmax(0,1fr);gap:2px 14px}.fact .ic{grid-row:1/3}.fact h3{margin:0}.sec{padding:20px 18px}}
+</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
-<div class="bar"><a class="brand" href="/">Colreative Apps</a><nav aria-label="Main"><a href="/ascend/">Ascend</a><a href="/ascend/#support">Support</a></nav></div>
-<div class="hero"><h1>Ascend privacy policy</h1><p>What the app keeps, what Google receives and how to delete it.</p></div>
+<div class="bar"><a class="brand" href="/ascend/"><img src="/ascend/icon.png" width="32" height="32" alt="">Ascend</a><nav aria-label="Main"><a href="/ascend/#support">Support</a><a href="/ascend/#faq">Questions</a><a href="/ascend/privacy/">Privacy</a></nav></div>
+<div class="hero"><div class="app"><img src="/ascend/icon.png" width="256" height="256" alt="Ascend app icon"><div><h1>Privacy policy</h1><p>What Ascend keeps, what Google receives and how to delete it.</p></div></div><span class="pill">Last updated December 30, 2026</span></div>
 </div></header>
 <main>
-<section class="band"><div class="wrap text">
-<p class="date">Last updated December 27, 2026</p>
-<div class="summary"><strong>The short version</strong><ul>
-<li>There are no accounts. Your answers, notes and progress stay on your phone.</li>
-<li>We do not run any analytics, and we do not have a server that collects your information.</li>
-<li>The free version shows ads from Google AdMob. We ask for non-personalized ads, but Google still receives some device and ad information.</li>
-<li>Apple handles purchases. We never see your payment details.</li>
-<li>We do not sell your information.</li></ul></div>
-<p>This policy covers the Ascend: ASVAB Prep iPhone app (“Ascend”), made by Colreative Apps (“we”).</p>
-<h3>What stays on your phone</h3>
-<p>Anything you enter or do in the app is saved on your phone: your first name if you add one, branch and career interest, target score, test date, answers, results, saved questions, notes and settings. We cannot see it. If you back up your iPhone with Apple, that backup may include the app’s data. Apple handles those backups.</p>
-<h3>Ads and Google</h3>
+<section class="band alt"><div class="wrap"><h2>The short version</h2><div class="facts" style="margin-top:20px"><div class="fact"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span><h3>No accounts</h3><p>What you enter and do stays on your phone, unless you choose to back up your practice to your own iCloud.</p></div><div class="fact"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 5.3a3.5 3.5 0 0 1 0 6.4M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg></span><h3>No analytics by us</h3><p>We do not run any analytics or a server that collects your information, and we do not sell it.</p></div><div class="fact"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v4h3l8 4.5v-13L7 10zM18.5 9.5a4 4 0 0 1 0 5"/></svg></span><h3>Ads in the free version</h3><p>They come from Google AdMob. We ask for non-personalized ads, but Google still receives some device and ad information.</p></div><div class="fact"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></svg></span><h3>Apple handles purchases</h3><p>We never see your payment details.</p></div></div>
+<p class="intro">This policy covers the Ascend: ASVAB Prep iPhone app (“Ascend”), made by Colreative Apps (“we”).</p></div></section>
+<section class="band"><div class="wrap policy"><aside class="toc"><strong>On this page</strong><nav aria-label="Sections"><a href="#phone">On your phone</a><a href="#icloud">iCloud backup</a><a href="#ads">Ads and Google</a><a href="#purchases">Purchases</a><a href="#email">Contacting us</a><a href="#sharing">Sharing</a><a href="#reminders">Reminders and voices</a><a href="#delete">Deleting</a><a href="#children">Children</a><a href="#changes">Changes</a><a href="#contact">Contact</a></nav></aside>
+<div>
+<section class="sec" id="phone"><div class="head"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span><h2>What stays on your phone</h2></div>
+<p>Anything you enter or do in the app is saved on your phone: your first name if you add one, branch and career interest, target score, test date, answers, results, lesson progress, saved questions, notes and settings. We cannot see it. If you back up your iPhone with Apple, that backup may include the app’s data. Apple handles those backups.</p>
+</section>
+<section class="sec" id="icloud"><div class="head"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 18.5a4.5 4.5 0 0 1-.4-9A6 6 0 0 1 18 10.6a4 4 0 0 1-.6 7.9z"/></svg></span><h2>Optional iCloud backup</h2></div>
+<p>The app saves a backup to iCloud only when you tap Back up now in Settings. The backup goes to your own private iCloud storage, which Apple runs. We cannot see it.</p>
+<div class="two"><div><strong>In the backup</strong><ul><li>Answers and question history</li><li>Any unfinished quiz, and results</li><li>Lesson, level check and flashcard progress</li><li>Saved questions and notes</li><li>Study days</li><li>Which free tests you have used</li></ul></div><div><strong>Not in the backup</strong><ul><li>Name, branch and career interest</li><li>Target score and test date</li><li>Reminders and app settings</li><li>Purchase and ad records</li></ul></div></div>
+<p>The backup stays in your iCloud until you delete it. Resetting your progress or deleting the app does not remove it. The steps are under <a href="#delete">Keeping and deleting information</a> below.</p>
+</section>
+<section class="sec" id="ads"><div class="head"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v4h3l8 4.5v-13L7 10zM18.5 9.5a4 4 0 0 1 0 5"/></svg></span><h2>Ads and Google</h2></div>
 <p>The free version uses Google AdMob to show ads. We ask Google for non-personalized ads, set ads to a limited content rating, and ask Google to treat ad requests as coming from teens. Ascend does not ask to track you across other companies’ apps and websites.</p>
 <p>Google’s software may still collect:</p>
 <ul><li>your approximate location, worked out from your IP address</li><li>device or app identifiers</li><li>which ads you saw and how you interacted with them and the app, such as opening it</li><li>crash and performance information</li></ul>
 <p>Google uses this to show and measure ads, prevent fraud, and run and improve its ad service. It may share some of it with other companies that show ads. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
-<p>Where the law requires consent, a form asks for your choice before ads load. In those places you can change your answer in Settings, under Privacy, terms and feedback, by tapping Ad privacy choices. If you buy Remove ads, the app stops requesting ads.</p>
-<h3>Purchases</h3>
-<p>Apple processes the Remove ads purchase. The app asks Apple whether your account owns it, so it can turn off ads and restore your purchase. We do not receive your name, Apple Account or payment details through the app.</p>
-<h3>When you contact us</h3>
+<p>Where the law requires consent, a form asks for your choice before ads load. In those places you can change your answer in Settings, under Privacy, terms and feedback, by tapping Ad privacy choices. If you buy Full Access, the app stops requesting ads.</p>
+</section>
+<section class="sec" id="purchases"><div class="head"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></svg></span><h2>Purchases</h2></div>
+<p>Apple processes the Full Access purchase. The app asks Apple whether your account owns it, so it can open everything, turn off ads and restore your purchase. We do not receive your name, Apple Account or payment details through the app.</p>
+</section>
+<section class="sec" id="email"><div class="head"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7.5 8 6 8-6"/></svg></span><h2>When you contact us</h2></div>
 <p>If you email us, report a question or report an ad, we receive your email address and whatever you write. Nothing is sent until you send it. We use it to answer you and fix problems. We do not use it for marketing.</p>
-<h3>Things you choose to share</h3>
-<p>The progress card for recruiters can show your name, goals, test date and practice results. It goes only to the person or app you pick.</p>
-<h3>Reminders, voices and links</h3>
+</section>
+<section class="sec" id="sharing"><div class="head"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 15V3.5M8 7l4-3.5L16 7M6 11.5H5v9h14v-9h-1"/></svg></span><h2>Things you choose to share</h2></div>
+<p>The progress card for recruiters can show your name, goals, test date and practice results. A result picture shows your practice score and streak. Each goes only to the person or app you pick.</p>
+</section>
+<section class="sec" id="reminders"><div class="head"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15zM10 20.5h4"/></svg></span><h2>Reminders, voices and links</h2></div>
 <p>Your phone schedules study reminders and reads audio aloud with its own voices. Links to other websites, such as recruiting sites, open pages that have their own privacy policies.</p>
-<h3>Keeping and deleting information</h3>
-<p>To clear your practice history, use Reset practice progress in Settings. To remove everything the app saved on your phone, delete the app. We keep support emails only as long as we need them to help you or fix the problem. To have one deleted, email us from the same address. For information Google collected through ads, use Google’s privacy policy linked above.</p>
-<h3>Children</h3>
+</section>
+<section class="sec" id="delete"><div class="head"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.5 6.5h15M9.5 6.5v-3h5v3M6.5 6.5l1 14h9l1-14"/></svg></span><h2>Keeping and deleting information</h2></div>
+<p>To clear the practice history on your phone, use Reset practice progress in Settings. To remove everything the app saved on your phone, delete the app.</p>
+<p>Neither one deletes an iCloud backup. To delete that, open the iPhone Settings app, tap your name, then iCloud, open your storage list, choose Ascend and delete its data.</p>
+<p>We keep support emails only as long as we need them to help you or fix the problem. To have one deleted, email us from the same address. For information Google collected through ads, use Google’s privacy policy linked above.</p>
+</section>
+<section class="sec" id="children"><div class="head"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 5.3a3.5 3.5 0 0 1 0 6.4M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg></span><h2>Children</h2></div>
 <p>Ascend is for people preparing for the ASVAB, including high school students. It is not directed at children under 13, and we do not knowingly collect their information. If you think a child under 13 has emailed us, tell us and we will delete the message.</p>
-<h3>Changes</h3>
+</section>
+<section class="sec" id="changes"><div class="head"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 3.5v4h-4"/></svg></span><h2>Changes</h2></div>
 <p>If this policy changes, we will post the new version here with a new date.</p>
-<h3>Contact</h3>
+</section>
+<section class="sec contact" id="contact"><div class="head"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7.5 8 6 8-6"/></svg></span><h2>Contact</h2></div>
 <p>Questions about privacy: <a class="email" href="mailto:ColreativeSupport@gmail.com">ColreativeSupport@gmail.com</a></p>
-</div></section>
+</section>
+</div></div></section>
 </main>
 <footer><div class="wrap"><p>Ascend: ASVAB Prep is an independent study app. It is not affiliated with, endorsed by, or sponsored by the U.S. Department of Defense, any military service, or the official ASVAB program. ASVAB and military service names belong to their owners and are used here only to describe the test this app helps you study for.</p><p>© 2026 Colreative Apps · <a href="/ascend/privacy/">Privacy policy</a> · <a href="/ascend/#support">Support</a></p></div></footer>
 </body>

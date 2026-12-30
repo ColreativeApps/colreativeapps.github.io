@@ -12,18 +12,46 @@
 <link rel="icon" href="/ascend/icon.png">
 <link rel="apple-touch-icon" href="/ascend/icon.png">
 <link rel="stylesheet" href="/assets/style.css">
-<style>:root{--navy:#1c2328;--gold:#3de0c5;--link:light-dark(#0f766b,#3de0c5)}.hero p{color:#d5dce0}</style>
+<style>
+:root{--bg:light-dark(#fff,#12171b);--ink:light-dark(#1c2328,#e9eeef);--muted:light-dark(#4f5b61,#aab6ba);--line:light-dark(#d5dddd,#333e45);--card:light-dark(#eef4f3,#1a2126);--navy:#1c2328;--gold:#3de0c5;--link:light-dark(#0f766b,#3de0c5);--tint:light-dark(#d9f5ef,#17443e);--panel:light-dark(#fff,#20292f)}
+.top{background:radial-gradient(900px 420px at 88% 0,#0f766b 0,transparent 70%),linear-gradient(160deg,#2a3238,#151a1e)}
+.hero p{color:#d5dce0}
+.brand{gap:10px}.brand img{width:32px;border-radius:8px}
+.pill{display:inline-block;background:#3de0c5;color:#12211f;font-weight:800;font-size:14px;border-radius:99px;padding:5px 14px;margin-top:24px}
+.ic{width:44px;height:44px;border-radius:12px;background:var(--tint);color:var(--link);display:grid;place-items:center;flex:none}
+.ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.points .ic{margin-bottom:14px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}
+.fact h3{margin:14px 0 6px}.fact p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.5}
+.intro{margin:26px 0 0;color:var(--muted)}
+.policy{display:grid;grid-template-columns:230px minmax(0,1fr);gap:40px;align-items:start}
+.toc{position:sticky;top:20px}.toc strong{display:block;margin-bottom:6px}
+.toc a{display:block;padding:7px 0 7px 14px;border-left:3px solid var(--line);text-decoration:none;font-weight:600;font-size:15px;color:var(--muted)}
+.toc a:hover{color:var(--link);border-color:var(--link)}
+.sec{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px 26px;margin-bottom:16px;scroll-margin-top:16px}
+.sec .head{display:flex;gap:14px;align-items:center;margin-bottom:12px}.sec h2{font-size:22px;margin:0}
+.sec p{margin:0 0 12px}.sec>:last-child{margin-bottom:0}.sec ul{margin:0 0 12px;padding-left:20px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 12px}
+.two div{background:var(--card);border-radius:12px;padding:14px 16px}.two ul{margin:6px 0 0}
+.contact{background:linear-gradient(135deg,#0f766b,#1c2328)}
+.sec.contact{border:0;margin:0}.contact a{color:#7df0dc}
+@media(max-width:900px){.facts{grid-template-columns:1fr 1fr}.policy{grid-template-columns:minmax(0,1fr);gap:24px}.toc{position:static}.toc nav{display:flex;flex-wrap:wrap;gap:8px}.toc a{border:1px solid var(--line);border-radius:99px;padding:9px 14px;background:var(--panel)}}
+@media(max-width:560px){.facts,.two{grid-template-columns:minmax(0,1fr)}.fact{display:grid;grid-template-columns:44px minmax(0,1fr);gap:2px 14px}.fact .ic{grid-row:1/3}.fact h3{margin:0}.sec{padding:20px 18px}}
+</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
-<div class="bar"><a class="brand" href="/">Colreative Apps</a><nav aria-label="Main"><a href="/ascend/#support">Support</a><a href="/ascend/#faq">Questions</a><a href="/ascend/privacy/">Privacy</a></nav></div>
-<div class="hero"><div class="app"><img src="/ascend/icon.png" width="256" height="256" alt="Ascend app icon"><div><h1>Ascend: ASVAB Prep</h1><p>Lessons, practice and timed tests for the ASVAB, on your iPhone.</p></div></div></div>
+<div class="bar"><a class="brand" href="/ascend/"><img src="/ascend/icon.png" width="32" height="32" alt="">Ascend</a><nav aria-label="Main"><a href="/ascend/#support">Support</a><a href="/ascend/#faq">Questions</a><a href="/ascend/privacy/">Privacy</a></nav></div>
+<div class="hero"><div class="app"><img src="/ascend/icon.png" width="256" height="256" alt="Ascend app icon"><div><h1>Ascend: ASVAB Prep</h1><p>Lessons, practice and timed tests for the ASVAB, on your iPhone.</p></div></div>
+<div class="shots"><img src="/ascend/screen-1.jpg" width="640" height="1387" alt="Study screen with lessons and a progress bar for each subject group"><img src="/ascend/screen-2.jpg" width="640" height="1387" alt="Your skills screen with a level for all ten subjects"><img src="/ascend/screen-3.jpg" width="640" height="1387" alt="Mathematics Knowledge screen with its next lesson and small topics"><img src="/ascend/screen-4.jpg" width="640" height="1387" alt="Test screen with practice by subject and full timed tests"></div>
+</div>
 </div></header>
 <main>
 <section class="band"><div class="wrap points">
-<div><h3>Practice that teaches</h3><p>More than 2,500 original questions across all ten subjects, each with an explanation.</p></div>
-<div><h3>Start from the basics</h3><p>Short lessons, flashcards and cheat sheets, including math from zero.</p></div>
-<div><h3>Get used to the clock</h3><p>Timed practice that follows the computer test’s question counts and time limits.</p></div>
+<div><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v14c3.5 0 6.5.5 8.5 2 2-1.5 5-2 8.5-2v-14C17 4.5 14 5 12 6.5zM12 6.5v14"/></svg></span><h3>Practice that teaches</h3><p>More than 2,500 original questions across all ten subjects, each with an explanation.</p></div>
+<div><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 20h5v-5h5v-5h5V4.500"/></svg></span><h3>Start from the basics</h3><p>Free Basics lessons in every subject, including math from zero, plus flashcards and cheat sheets.</p></div>
+<div><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M12 7v5l3.500 2"/></svg></span><h3>Get used to the clock</h3><p>Timed practice that follows the computer test’s question counts and time limits.</p></div>
 </div></section>
 <section class="band alt" id="support"><div class="wrap text">
 <h2>Support</h2>
@@ -35,13 +63,13 @@
 <details><summary>Is Ascend an official ASVAB app?</summary><p>No. Ascend is an independent study app. It is not affiliated with or endorsed by the Department of Defense, any military service or the official ASVAB program. For official information, visit <a href="https://www.officialasvab.com/">officialasvab.com</a>.</p></details>
 <details><summary>Are these real ASVAB questions?</summary><p>No. They are original practice questions. We never use real or remembered test questions.</p></details>
 <details><summary>Will Ascend tell me my AFQT score?</summary><p>No. Your results are practice percentages. An AFQT score is a percentile that only the official test can give you, and no app can promise a score.</p></details>
-<details><summary>What is free?</summary><p>Every question, explanation, lesson and flashcard is free. You also get one full practice ASVAB a day and as many timed AFQT tests as you like. The free version shows at most one ad a day, after you leave a results screen.</p></details>
-<details><summary>What does Remove ads do?</summary><p>It is one payment, not a subscription. It turns off ads and lets you take as many full practice tests as you want.</p></details>
-<details><summary>How do I get my purchase back on a new iPhone?</summary><p>Sign in with the same Apple Account, open Ascend, go to Settings, tap Remove ads, then tap Restore purchase.</p></details>
-<details><summary>Will my progress move to a new iPhone?</summary><p>Ascend has no account or cloud backup of its own, so your progress stays on your phone. If you delete the app, your progress is deleted too.</p></details>
+<details><summary>What is free?</summary><p>The free version includes the Where to begin test once every 7 days, your skill levels, 25 practice questions a day, every Basics lesson, a timed AFQT every 7 days, one full practice ASVAB, 5 Must Know facts per topic, your study plan, flashcards, cheat sheets and mistake review. Where to begin covers the four AFQT subjects. Each of the other six subjects also has its own free check every 7 days. Every question you answer comes with an explanation. After a timed test, you see your score and weakest subject.</p><p>The free version has ads. They appear only when you leave a finished activity, never during a quiz or lesson, at most 6 a day and at least 5 minutes apart.</p></details>
+<details><summary>What is Full Access?</summary><p>It is one payment, not a subscription. It turns off ads and opens every lesson, unlimited practice questions, unlimited timed AFQT, full practice and Where to begin tests, full test reports and every Must Know fact.</p></details>
+<details><summary>How do I get my purchase back on a new iPhone?</summary><p>Sign in with the same Apple Account, open Ascend, go to Settings, tap Full Access, then tap Restore Purchases.</p></details>
+<details><summary>Will my progress move to a new iPhone?</summary><p>Your practice can. On your old iPhone, open Ascend, go to Settings and tap Back up now under iCloud backup. On the new one, sign in with the same Apple Account and tap Restore from iCloud. Backups are not automatic, so back up again before you switch phones or delete the app. Your name, goals, test date and settings are not in the backup, so you will need to set those again.</p><p>If you delete the app without a backup, your progress is gone.</p></details>
 <details><summary>I think an answer is wrong. What do I do?</summary><p>Tap Report on that question, or email us the wording of the question. Report is hidden during timed tests, so you can do it afterward in regular practice.</p></details>
-<details><summary>My daily reminder does not show up. What should I check?</summary><p>In Ascend, open Settings and look under Daily study reminder. It shows when the next one is due, or tells you if notifications are off for the app.</p></details>
-<details><summary>How do I erase my progress?</summary><p>Go to Settings and tap Reset practice progress. This clears answers, results, streaks, flashcards, saved questions and notes. To erase your goals and name too, delete the app.</p></details>
+<details><summary>My daily reminder does not show up. What should I check?</summary><p>In Ascend, open Settings and look under Daily study reminder. It shows when the next one is due, or tells you if notifications are off for the app. The daily reminder skips days when you have already studied.</p></details>
+<details><summary>How do I erase my progress?</summary><p>Go to Settings and tap Reset practice progress. This clears answers, results, lesson progress, streaks, flashcards, saved questions and notes on your phone. To erase your goals and name too, delete the app.</p><p>Neither one deletes an iCloud backup. To delete that, open the iPhone Settings app, tap your name, then iCloud, open your storage list, choose Ascend and delete its data.</p></details>
 <details><summary>How do I get a refund?</summary><p>Apple handles App Store refunds. Go to <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>, sign in and choose “Request a refund”.</p></details>
 </div></section>
 </main>
